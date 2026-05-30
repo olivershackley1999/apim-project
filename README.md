@@ -77,6 +77,4 @@ az deployment group create \
 
 The free tier clears a couple of calls and then returns 429 (too many requests), the premium tier clears all of them, and an identical question comes back from the cache the second time it is asked.
 
-## Contact
 
-Find me on [LinkedIn](https://www.linkedin.com/in/oliver-shackley/) or through the contact form on [my site](https://olivershackley.com).
